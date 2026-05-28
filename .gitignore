@@ -1,0 +1,18 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+logs/
+airflow/logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep raw data optional. Remove the next line if you intentionally want to upload Kaggle CSVs.
+data/raw/*.csv
+
+# Processed output can be regenerated.
+data/processed/*.csv
